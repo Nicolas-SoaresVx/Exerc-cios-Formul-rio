@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-08">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Ficha Médica</title>
+    </head>
+    <body>
+        <header>
+            <strong><h1>Ficha Médica</h1></strong>
+        </header>
+        <form action="/processar" method="POST">
+            <p>
+                <label for="nome"><strong>Nome:</strong></label><br>
+                <input type="text" id="nome" name="nome" placeholder="Exemplo: Nicolas" required>
+            </p>
+            <p>
+                <label for="data"><strong>Data de nascimento:</strong></label><br>
+                <input type="date" id="data" name="data" placeholder="Exemplo: 11/11/1990" required>
+            </p>
+            <p>
+                <label for="convenio"><strong>Convênio:</strong></label><br>
+                <input type="radio" id="opcaoConvenio" name="convenio">
+                <label for="sim">Sim</label>
+                <input type="radio" id="opcaoConvenio" name="convenio">
+                <label for="nao">Não</label><br>
+                <input type="text" id="qualConvenio" name="qualConvenio" placeholder="Se SIM, qual?" required>
+            </p>
+            <p>
+                <label for="tipo"><strong>Tipo Sanguíneo:</strong></label><br>
+                <select id="tiposanguineo" name="tiposanguineo">
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                    <option value="O+">O+</option>
+                    <option value="O-">O-</option>
+                </select>
+            </p>
+            <p>
+                <label for="fuma"><strong>Fumante?</strong></label><br>
+                <input type="radio" id="opcaoFuma" name="fuma">
+                <label for="sim">Sim</label>
+                <input type="radio" id="opcaoFuma2" name="fuma">
+                <label for="nao">Não</label>
+            </p>
+            <p>
+                <label for="alergia"><strong>Possuia Alergia?</strong></label><br>
+                <input type="radio" id="opcaoAlergia" name="alergia">
+                <label for="sim">Sim</label>
+                <input type="radio" id="opcaoAlergia" name="alergia">
+                <label for="nao">Não</label><br>
+                <input type="text" id="qualAlergia" name="qualAlergia" placeholder="Se SIM, qual?" required>
+            </p>
+            <p>
+                <label for="medicamento"><strong>Toma algum Medicamento?</strong></label><br>
+                <input type="radio" id="opcaoMedicamento" name="medicamento">
+                <label for="sim">Sim</label>
+                <input type="radio" id="opcaoMedicamento" name="medicamento">
+                <label for="nao">Não</label><br>
+                <input type="text" id="qualMedicamento" name="qualMedicamento" placeholder="Se SIM, qual?" required>
+            </p>
+            <p>
+                <label for="bebida"><strong>Consome Bebida Alcóolica?</strong></label><br>
+                <input type="radio" id="opcaoBebida" name="bebida">
+                <label for="sim">Sim</label>
+                <input type="radio" id="opcaoBebida" name="bebida">
+                <label for="nao">Não</label><br>
+                <input type="text" id="qualBebida" name="qualBebida" placeholder="Se SIM, qual?" required>
+            </p>
+            <p>
+                <label for="contato"><strong>Contato:</strong></label><br>
+                <input type="tel" id="contato" name="contato" placeholder="(99) 99999-9999" required>
+            </p>
+            <div class="button"><button class="button" type="submit">Enviar</button></div>
+        </form>
+        <footer>
+            <p>Nicolas Soares da Costa - 3º DS</p>
+        </footer>
+    </body>
+</html>

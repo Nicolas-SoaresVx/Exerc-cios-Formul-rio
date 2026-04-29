@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-08">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Formulario</title>
+    </head>
+    <body>
+        <header class="cabecalho">
+           <strong><h1>FORMULÁRIO</h1></strong>
+        </header>
+        <form action="/processar" method="POST">
+            <p>
+                <label for="nome"><strong>Nome:</strong></label><br>
+                <input type="text" id="nome" name="nome" placeholder="Nome" required>
+            </p>
+            <p>
+                <label for="idade"><strong>Idade:</strong></label><br>
+                <input type="number" id="idade" name="idade" placeholder="Idade" min="0" max="150" required>
+            </p>
+            <p>
+                <label for="data"><strong>Data de Nascimento:</strong></label><br>
+                <input type="date" id="data" name="data" placeholder="Data de Nascimento" required>
+            </p>
+            <p>
+                <label for="email"><strong>E-mail:</strong></label><br>
+                <input type="email" id="email" name="email" placeholder="Exemplo: forms2026@gmail.com" required>
+            </p>
+            <p>
+                <label for="cidade"><strong>Cidade Natal:</strong></label><br>
+                <input type="text" id="cidade" name="cidade" placeholder="Cidade Natal" required>
+            </p>
+            <p>
+                <label for="curso"><strong>Curso:</strong></label><br>
+                <input type="text" id="curso" name="curso" placeholder="Exemplo: Engenharia" required>
+            </p>
+            <p>
+                <label for="cidade1"><strong>Cidade que Mora</strong></label><br>
+                <input type="text" id="cidade" name="cidade1" placeholder="Cidade que Mora" required>
+            </p>
+           <div class="button"><button class="button" type="submit">Enviar</button></div> 
+        </form> 
+        <footer>
+            <p>Nicolas Soares da Costa - 3º DS</p>
+        </footer>
+    </body>
+</html>
