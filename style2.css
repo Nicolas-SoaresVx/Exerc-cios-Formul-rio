@@ -1,0 +1,47 @@
+*{ /* O "*" serve para selecionar todas as tags*/
+    
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    text-align: center;
+    background: linear-gradient(50deg, #58ffc7, #ff58c7);
+    height: 80px;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-align: center;
+
+/* Códigos para deixar configurado o footer lá embaixo da página*/
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+/* --------------------------------*/
+
+    background: linear-gradient(50deg, #58ffc7, #ff58c7);
+}
+footer{
+    color: white;
+    background-color: black;
+    text-align: center;
+    height: 50px;
+    /* Código para deixar fixo lá embaixo, junto com os de cima*/
+        margin-top: auto;
+    /* --------------------------------*/  
+}
+
+
+
+button{
+    letter-spacing: 2px;
+    margin: auto;
+    margin-bottom: 15px;
+    text-align: center;
+    box-shadow: 5px 5px 10px black;
+    border-radius: 5px;
+    width: 100px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
